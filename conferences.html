@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Conference participation without publication and academic professional development by Surajit Das.">
+<meta name="theme-color" content="#f8f9fa">
+<title>Conferences &amp; Training | Surajit Das</title>
+<style>
+:root{--bg:#f7f8fa;--paper:#fff;--ink:#172b3f;--muted:#566879;--line:#dce3e9;--accent:#126aa3;--soft:#e8f1f7;--green:#166448;--greenbg:#e6f4ec;--gold:#8a5b12;--goldbg:#fff4df}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);font:16px/1.6 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink)}a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #4ca4d5;outline-offset:3px}.container{max-width:1120px;margin:auto;padding-inline:36px}
+.topbar{border-bottom:1px solid var(--line);background:var(--paper)}.topbar .container{display:flex;align-items:center;justify-content:space-between;gap:18px;min-height:74px}.identity{display:flex;align-items:center;gap:12px;font-weight:700;color:var(--ink);white-space:nowrap}.monogram{height:36px;width:36px;border-radius:9px;background:#1a3b59;color:#fff;display:grid;place-items:center;font-size:13px;letter-spacing:.05em}nav{display:flex;gap:22px;align-items:center;font-size:14px}nav a{color:var(--muted)}nav a:hover{color:var(--accent)}
+.hero{background:#eaf1f7;border-bottom:1px solid #d5e2ec;padding:58px 0 48px}.hero .container{display:flex;justify-content:space-between;align-items:end;gap:36px}.hero h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(42px,6vw,69px);font-weight:500;margin:0;letter-spacing:-.055em;line-height:1.12}.hero p{margin:15px 0 0;color:#48647a;font-size:17px}.hero .date{font-size:13px;color:var(--muted);white-space:nowrap}.hero-actions{display:flex;flex-direction:column;align-items:flex-end;gap:12px}.download-pdf{display:inline-flex;align-items:center;justify-content:center;gap:9px;background:#1a3b59;color:#fff;border:1px solid #1a3b59;border-radius:8px;padding:12px 17px;font:600 14px/1.4 system-ui,sans-serif;white-space:nowrap}.download-pdf:hover{background:#24587e;text-decoration:none}.download-pdf svg{width:18px;height:18px;flex:none}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;border:1px solid var(--line);border-radius:13px;background:var(--line);overflow:hidden;margin:28px 0}.stat{background:var(--paper);padding:18px 22px}.stat strong{display:block;font-size:29px;line-height:1.3;letter-spacing:-.04em;color:var(--ink)}.stat span{display:block;font-size:13px;color:var(--muted)}
+main{padding-bottom:50px}.toolbar{display:flex;gap:12px;flex-wrap:wrap;align-items:end;padding:5px 0 20px}.control{display:flex;flex-direction:column;gap:5px;min-width:130px}.control.search{flex:1;min-width:220px}.control label{font-size:12px;font-weight:700;color:var(--muted)}input,select,button{font:inherit;color:var(--ink);background:var(--paper);border:1px solid #cdd8e1;border-radius:8px;padding:11px 14px;min-height:46px}button{cursor:pointer;font-weight:600;font-size:14px}button:hover{background:var(--soft)}input::placeholder{color:#748494}select{padding-right:30px}.results{margin:0 0 14px;color:var(--muted);font-size:13px}
+.publication-section{margin:0 0 31px;scroll-margin-top:16px}.section-heading{display:flex;justify-content:space-between;gap:12px;align-items:baseline;margin:22px 0 13px}.section-heading h2{font-size:22px;line-height:1.3;letter-spacing:-.035em;margin:0;font-weight:700}.section-count{font-size:13px;color:var(--muted);white-space:nowrap}.papers{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--paper)}.paper{display:grid;grid-template-columns:120px 1fr;gap:20px;padding:25px 26px;border-bottom:1px solid var(--line)}.paper:last-child{border:0}.paper:hover{background:#fcfdff}.paper-date{font-size:14px;font-weight:650;color:#617488;padding-top:2px}.paper h3{font-size:19px;line-height:1.4;margin:9px 0 7px;letter-spacing:-.015em}.status{display:inline-block;font-size:11px;font-weight:700;padding:3px 8px;border-radius:5px;background:var(--soft);color:#315775;line-height:1.4}.status.published{color:var(--green);background:var(--greenbg)}.status.accepted,.status.under-review{color:var(--gold);background:var(--goldbg)}.details{margin:0;font-size:14px;color:var(--muted)}.links{display:flex;gap:8px 16px;flex-wrap:wrap;margin-top:12px;font-size:13px;font-weight:650}.links a{overflow-wrap:anywhere}.links span{font-size:12px}.empty{padding:38px;text-align:center;border:1px dashed #adbdca;border-radius:12px;background:var(--paper)}[hidden]{display:none!important}footer{border-top:1px solid var(--line);padding:26px 0 36px;color:var(--muted);font-size:13px}footer p{margin:0;max-width:800px}
+@media(max-width:680px){.container{padding-inline:20px}.topbar .container{min-height:64px}nav{gap:12px;font-size:12px}nav a:first-child{display:none}.hero{padding:36px 0}.hero .container{display:block}.hero .date{display:block;margin:0}.hero-actions{align-items:flex-start;margin-top:22px}.hero p{font-size:15px}.stats{margin:20px 0}.stat{padding:12px 10px}.stat strong{font-size:24px}.stat span{font-size:11px;line-height:1.3}.control.search{flex-basis:100%}.control{flex:1;min-width:0}.toolbar button{flex:0 0 auto}.paper{grid-template-columns:1fr;gap:7px;padding:20px}.paper-date{font-size:12px}.paper h3{font-size:17px}.section-heading h2{font-size:19px}.section-count{font-size:12px}}
+@media print{body{background:white}.topbar,.toolbar,.results,.stats,footer{display:none!important}.hero{padding:12px 0;background:none;border:0}.hero h1{font-size:36px}.hero-actions{display:none!important}.container{max-width:none;padding:0}.papers{border:none}.paper{break-inside:avoid;padding:13px 0}.section-heading{break-after:avoid}a{color:#000}.paper h3{font-size:15px}main{padding:0}}
+
+.review-count{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;color:var(--green);background:var(--greenbg);border-radius:5px;padding:4px 8px}
+.certificate-link{display:inline-flex;align-items:center;gap:6px}
+.certificate-link svg{height:16px;width:16px;flex:none}
+.hero .date{white-space:normal}
+@media(max-width:680px){nav a:first-child{display:inline}.topbar .container{flex-wrap:wrap;padding-block:12px}nav{flex-wrap:wrap}}
+
+/* Shared navigation across the academic portfolio */
+.site-nav{display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-size:14px}
+.site-nav a{color:var(--muted);padding:8px 11px;border-radius:7px;white-space:nowrap}
+.site-nav a:hover{background:var(--soft);text-decoration:none;color:var(--accent)}
+.site-nav a[aria-current="page"]{background:var(--soft);color:var(--accent);font-weight:700}
+.section-nav{display:flex;gap:15px;flex-wrap:wrap;font-size:13px;margin:0 0 16px}
+.section-nav a{font-weight:600}
+@media(max-width:680px){.topbar .container{flex-wrap:wrap;gap:5px;padding-block:12px}.site-nav{gap:2px;width:100%;font-size:12px}.site-nav a:first-child{display:inline-block}.site-nav a{padding:7px 9px}.section-nav{gap:12px}}
+
+
+/* Native-size certificate previews, with no internal scrolling or cropping. */
+.certificate-preview{margin:18px 0 0;max-width:800px}
+.certificate-preview{border:1px solid var(--line);border-radius:8px;background:#fff;padding:12px}
+
+.certificate-preview img{display:block;width:auto;max-width:100%;height:auto;max-height:min(70vh,680px);object-fit:contain;margin-inline:auto}
+.certificate-preview figcaption{margin-top:7px;color:var(--muted);font-size:12px}
+.venue-stats{grid-template-columns:repeat(4,minmax(0,1fr))}
+.venue-stats .stat span{line-height:1.4}
+@media(max-width:680px){.venue-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.venue-stats .stat{padding:14px}.certificate-preview{margin-top:14px}}
+@media print{.certificate-preview{break-inside:avoid}.certificate-preview img{max-height:165mm;width:auto;max-width:100%}}
+.certificate-title{font-size:14px;font-weight:650;margin:0 0 8px;color:var(--ink)}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="container"><a class="identity" href="index.html"><span class="monogram" aria-hidden="true">SD</span> Surajit Das</a><nav class="site-nav" aria-label="Main navigation"><a href="index.html">Publications</a><a href="peer-review.html">Peer Review</a><a href="conferences.html" aria-current="page">Conferences &amp; Training</a></nav></div></header>
+<div class="hero" id="top">
+ <div class="container">
+  <div><h1>Conferences &amp; Training</h1><p>Surajit Das · Conference participation without publication and professional development</p></div>
+  <div class="hero-actions"><span class="date">Updated 21 December 2026</span></div>
+ </div>
+</div>
+<main class="container">
+ <div class="stats" aria-label="Documented academic activities">
+  <div class="stat"><strong>2</strong><span>Conference participations</span></div>
+  <div class="stat"><strong>2</strong><span>Training programmes</span></div>
+  <div class="stat"><strong>4</strong><span>Certificates</span></div>
+ </div>
+ <div class="section-nav" aria-label="Activity sections"><a href="#conferences">Conferences without publication</a><a href="#training">Professional development</a></div>
+ <section class="publication-section" id="conferences">
+  <div class="section-heading"><h2>Conferences Without Publication</h2><span class="section-count">2 events</span></div>
+  <div class="papers">
+   <article class="paper">
+    <div class="paper-date">27–29 March 2025</div>
+    <div class="paper-content">
+     <span class="status published">Participant</span>
+     <h3>XV International Grushin Sociological Conference</h3>
+     <p class="details">Human-Centricity vs. Sociocentricity: Individualisation and Interaction in the Modern World. Moscow, Russia.</p>
+     <figure class="certificate-preview">
+      <div class="certificate-title">Grushin Sociological Conference 2025 — Certificate of Participation</div>
+      <img src="conference_without_publication/c_icon/831093867.jpg" alt="Certificate of participation in the XV International Grushin Sociological Conference, Moscow, 27–29 March 2025" decoding="async">
+     </figure>
+    </div>
+   </article>
+   <article class="paper">
+    <div class="paper-date">2–3 July 2024</div>
+    <div class="paper-content">
+     <span class="status published">Participant</span>
+     <h3>Artificial Intelligence and Society (AIS)</h3>
+     <p class="details">Faculty of Computer Science, HSE University (National Research University Higher School of Economics), Moscow, Russia.</p>
+     <figure class="certificate-preview">
+      <div class="certificate-title">HSE AIS 2024 — Conference Participation Certificate</div>
+      <img src="conference_without_publication/c_icon/hse-ais-2024.jpg" alt="HSE University conference participation certificate for Artificial Intelligence and Society 2024" decoding="async">
+     </figure>
+    </div>
+   </article>
+  </div>
+ </section>
+ <section class="publication-section" id="training">
+  <div class="section-heading"><h2>Academic Training and Professional Development</h2><span class="section-count">2 programmes</span></div>
+  <div class="papers">
+   <article class="paper">
+    <div class="paper-date">31 October–1 November 2024</div>
+    <div class="paper-content">
+     <span class="status published">Completed · 16 academic hours</span>
+     <h3>Digital International Relations</h3>
+     <p class="details">Moscow State Institute of International Relations (MGIMO University), Ministry of Foreign Affairs of the Russian Federation, Moscow, Russia. Professional development programme (Цифровые международные отношения).</p>
+     <figure class="certificate-preview">
+      <div class="certificate-title">MGIMO University — Professional Development Certificate</div>
+      <img src="conference_without_publication/c_icon/MIGMO.jpg" alt="MGIMO University professional development certificate in Digital International Relations, 16 academic hours" decoding="async">
+     </figure>
+    </div>
+   </article>
+   <article class="paper">
+    <div class="paper-date">15–19 February 2022</div>
+    <div class="paper-content">
+     <span class="status published">Completed · 15 hours of tuition</span>
+     <h3>Winter School: Computer Engineering — Applied AI and Robotics</h3>
+     <p class="details">Tomsk State University, Russia. Certificate of Completion for the winter school programme in applied artificial intelligence and robotics.</p>
+     <figure class="certificate-preview">
+      <div class="certificate-title">Tomsk State University — Winter School Certificate of Completion</div>
+      <img src="conference_without_publication/c_icon/tomsk-state-university-winter-school-2022.jpg" alt="Tomsk State University Certificate of Completion for Winter School Computer Engineering: Applied AI and Robotics, 15–19 February 2022" decoding="async">
+     </figure>
+    </div>
+   </article>
+  </div>
+ </section>
+</main>
+<footer><div class="container"><p>Activities are documented by the supplied certificates. Conference papers and academic peer-review service are listed separately on the Publications and Peer Review pages.</p></div></footer>
+</body>
+</html>
